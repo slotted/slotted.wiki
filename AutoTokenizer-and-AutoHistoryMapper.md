@@ -117,4 +117,4 @@ If we wanted to add a parameter it would look like this:
 	}
 No need to even define the AutoTokenizer interface. AutoHistoryMapper does that for you.
 
-See [[Overview]] or [[Migrate GWT Activites and Places]] for complete examples on how AutoHistoryMapper is wired with the SlottedController
+See [[Overview]] or [[Migrate GWT Activities and Places]] for complete examples on how AutoHistoryMapper is wired with the SlottedController
