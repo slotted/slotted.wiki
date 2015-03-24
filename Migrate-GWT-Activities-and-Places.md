@@ -68,6 +68,8 @@ We are going to add a BasePlace and BaseActivity, and then change HelloPlace and
 ##Create a Base for the Hierarchy
 Below is an implementation of the Base location with a Slot implemented as an MVP. For more information on how Slot hierarchies are created, please refer to the Overview wiki.
 
+BasePlace
+
 	public class BasePlace extends MappedSlottedPlace {
 		public static final Slot SLOT = new Slot(new BasePlace(), new HelloPlace("Base!"));
 	
@@ -79,6 +81,7 @@ Below is an implementation of the Base location with a Slot implemented as an MV
 			return new Slot[] {SLOT};
 		}
 	}
+BaseActivity
 
 	public class BaseActivity extends SlottedActivity {
 		// Used to obtain views
@@ -104,10 +107,12 @@ Below is an implementation of the Base location with a Slot implemented as an MV
 			return null;
 		}
 	}
+BaseView
 
 	public interface BaseView extends IsWidget {
 		AcceptsOneWidget getSlotDisplay();
 	}
+BaseViewImpl
 
 	public class BaseViewImpl extends Composite implements BaseView {
 		interface TheUiBinder extends UiBinder<Widget, BaseViewImpl> {}
@@ -124,6 +129,7 @@ Below is an implementation of the Base location with a Slot implemented as an MV
 			return slotPanel;
 		}
 	}
+BaseViewImpl.ui.xml
 
 	<!DOCTYPE ui:UiBinder SYSTEM "http://dl.google.com/gwt/DTD/xhtml.ent">
 	<ui:UiBinder xmlns:ui="urn:ui:com.google.gwt.uibinder"
