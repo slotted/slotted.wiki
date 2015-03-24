@@ -25,7 +25,7 @@ Be reassured that you only need to change a few lines of code to get an A&P proj
 ##Simple Example
 We are going to build a simple example to demonstrate how Slots work in the Slotted framework.
 
-###HomePlace.java
+###HomePlace
 	public class HomePlace extends SlottedPlace {
 		@Override public Slot getParentSlot() {
 			return SlottedController.RootSlot;
@@ -51,6 +51,7 @@ In this example, there really is no Slot information, so it would be completely 
 
 ###ParentPlace
 We will start showing a simple hierarchy, starting with the ParentPlace.
+
 	public class ParentPlace extends SlottedPlace {
 		public static final Slot SLOT = new Slot(new ParentPlace(), new NestedPlace());
 	
@@ -73,6 +74,7 @@ For example, if you tell SlottedController to goTo() the ParentPlace, it will di
 
 ###ParentActivity
 Now lets look at the differences between Activity and SlottedActivity.
+
 	public class ParentActivity extends SlottedActivity {
 		private SimplePanel slotPNL;
 	
@@ -100,6 +102,7 @@ In this example we aren't using an MVP model for code brevity, but we could easi
 
 ###NestedPlace and NestedActivity
 NestedPlace is the middle Place in the hierarchy, and defines the NestedLevelTwo as its default child place.
+
 	public class NestedPlace extends SlottedPlace {
 		public static final Slot SLOT = new Slot(new NestedPlace(), new NestedLevelTwoPlace());
 	
@@ -117,6 +120,7 @@ NestedPlace is the middle Place in the hierarchy, and defines the NestedLevelTwo
 		}
 	}
 NestedActivity is just like the ParentActivity, and again for code brevity we skip the View, but that can easily be added.
+
 	public class NestedActivity extends SlottedActivity {
 		private SimplePanel slotPNL;
 	
@@ -139,6 +143,7 @@ NestedActivity is just like the ParentActivity, and again for code brevity we sk
 	}
 ###NestedLevelTwoPlace and NestedLevelTwoActivity
 For the final level in the hierarchy, we show how you can mix a SlottedPlace with a standard Activity.
+
 	public class NestedLevelTwoPlace extends SlottedPlace {
 		@Override public Slot getParentSlot() {
 			return NestedPlace.SLOT;
@@ -153,6 +158,7 @@ For the final level in the hierarchy, we show how you can mix a SlottedPlace wit
 		}
 	}
 NestedLevelTwoActivity extends the standard AbstactActivity that is used in A&P. You can also see that you must implement the start method with two parameters using the legacy EventBus.
+
 	public class NestedLevelTwoActivity extends AbstractActivity {
 		@Override public void start(AcceptsOneWidget panel, com.google.gwt.event.shared.EventBus eventBus) {
 			panel.setWidget(new HTML("Nested Level Two View"));
@@ -161,6 +167,7 @@ NestedLevelTwoActivity extends the standard AbstactActivity that is used in A&P.
 
 ###Putting It All Together
 Here's how all the pieces come together in onModuleLoad():
+
 	public class Simple implements EntryPoint {
 		public static SlottedController slottedController;
 	
