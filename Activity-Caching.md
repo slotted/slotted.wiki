@@ -1,3 +1,4 @@
+#Activity Cache EXPERIMENTAL (v0.3)
 Activity Cache allows for Slots to cache the DOM content of an Activity. The Activity DOM elements don't detach from the page, but are kept with a CSS (display: none). The Activity is moved into a backgrounded state, and when the Place is navigated to again, the CSS (display: none) is removed and the view is shown with visual state intact.
 
 ##Why EXPERIMENTAL?
