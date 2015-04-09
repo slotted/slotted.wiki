@@ -11,4 +11,4 @@ To add Slotted to your Maven project, add this to your pom.xml:
         <version>0.4</version>
       </dependency>
     </dependencies>
-When 0.5 development starts, A Slotted-0.5-SNAPSHOT version can be found here: https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/slotted/slotted/0.5-SNAPSHOT/
+A Slotted-0.5-SNAPSHOT version can be found here: https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/slotted/slotted/0.5-SNAPSHOT/
