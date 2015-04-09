@@ -6,3 +6,4 @@
 * [[Code Splitting]]
 * [[Delayed Load]]
 * [[Slotted Dialog]]
+* [[Activity Caching]]
