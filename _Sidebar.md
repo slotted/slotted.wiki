@@ -7,3 +7,4 @@
 * [[Delayed Load]]
 * [[Slotted Dialog]]
 * [[Activity Caching]]
+* [[Release Notes]]
