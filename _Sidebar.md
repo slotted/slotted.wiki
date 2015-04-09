@@ -5,3 +5,4 @@
 * [[Gin Integration]]
 * [[Code Splitting]]
 * [[Delayed Load]]
+* [[Slotted Dialog]]
