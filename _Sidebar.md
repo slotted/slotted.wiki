@@ -4,3 +4,4 @@
 * [[AutoTokenizer and AutoHistoryMapper]]
 * [[Gin Integration]]
 * [[Code Splitting]]
+* [[Delayed Load]]
