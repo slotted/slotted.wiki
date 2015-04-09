@@ -1,4 +1,4 @@
-# Code Splitting in Slotted
+# Code Splitting in Slotted (v0.4)
 Slotted 0.4 was refactored to make code splitting easy. Slotted uses the Async Callback pattern to create all Activities, which allows the Activity construction to happen inside a GWT.runAsync() call needed for code splitting. The code splitting can happen at the Activity level, or multiple Activities can be grouped into a CodeSplitMapper to provide a large grouping. Slotted also provides the ability to code split around Ginjectors.
 
 ## Single Activity
