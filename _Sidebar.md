@@ -3,3 +3,4 @@
 * [[Migrate GWT Activities and Places]]
 * [[AutoTokenizer and AutoHistoryMapper]]
 * [[Gin Integration]]
+* [[Code Splitting]]
